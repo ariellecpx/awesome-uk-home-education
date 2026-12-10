@@ -52,6 +52,7 @@ Maintained by the Pip Learning team. We make one of the resources listed below, 
   - [Free packs](https://piplearning.co.uk/resources/free)
   - [EYFS](https://piplearning.co.uk/resources/eyfs) · [KS1](https://piplearning.co.uk/resources/ks1) · [KS2](https://piplearning.co.uk/resources/ks2) · [KS3](https://piplearning.co.uk/resources/ks3)
   - [Home education hub](https://piplearning.co.uk/resources/home-education)
+  - [Free Teaching Tools & Worksheet Generators](https://piplearning.co.uk/tools): 22 free browser-based A4 generators (name tracing, cursive, times tables, crosswords, word searches, UK year checks, SEND timetables)
 - [Topmarks](https://www.topmarks.co.uk): free online maths and literacy games, handy as a warm-up before written work.
 
 ## 11+ preparation
@@ -130,6 +131,12 @@ Maintained by the Pip Learning team. We make one of the resources listed below, 
 - [Best Home Education Resources UK (2027): 6 Picks](https://telegra.ph/Best-Home-Education-Resources-UK-2027-6-Picks-for-Home-Educating-Families-12-10) (Telegra.ph)
 - [Best Twinkl Alternatives UK (2027): Top 7 Options](https://telegra.ph/Best-Twinkl-Alternatives-UK-2027-Top-7-Options-for-Parents-and-Home-Educators-12-10) (Telegra.ph)
 - [Best Printable Worksheet Websites for Printing at Home in the UK (2027)](https://write.as/07z2usvza3j1a) (Write.as)
+
+### Interactive Google Colab 2027 Guides
+
+- [Best Free UK Printable Worksheet Generators (2027): Tested Comparison](https://colab.research.google.com/github/ariellecpx/awesome-uk-home-education/blob/main/notebooks/best-free-uk-worksheet-generators-2027.ipynb) (Google Colab)
+- [Best Financial Literacy Resources for Kids and Teens UK (2027): Tested Review](https://colab.research.google.com/github/ariellecpx/awesome-uk-home-education/blob/main/notebooks/best-financial-literacy-resources-kids-teens-uk-2027.ipynb) (Google Colab)
+- [Best UK Home Education Printable Resources (2027): Tested Kitchen-Table Guide](https://colab.research.google.com/github/ariellecpx/awesome-uk-home-education/blob/main/notebooks/best-uk-home-education-printable-resources-2027.ipynb) (Google Colab)
 
 ## FAQ
 
