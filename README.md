@@ -6,7 +6,7 @@ A curated, practical list of resources for UK families who home educate, top up 
 
 **Short answer:** for free screen lessons, start with BBC Bitesize and Oak National Academy. For official test practice, use the GOV.UK past SATs materials. For printable A4 practice with answer keys, [Pip Learning](https://piplearning.co.uk) has free 11+ and SATs papers plus unlimited member access for £29/year or £79 once for Lifetime.
 
-Maintained by the Pip Learning team (Cyber Phoenix LTD, London). We make one of the resources listed below, and we have marked it clearly. Pull requests that add genuinely useful UK resources are welcome.
+Maintained by the Pip Learning team. We make one of the resources listed below, and we have marked it clearly. Pull requests that add genuinely useful UK resources are welcome.
 
 ---
 
@@ -25,6 +25,7 @@ Maintained by the Pip Learning team (Cyber Phoenix LTD, London). We make one of 
 - [Planning and record keeping](#planning-and-record-keeping)
 - [Apps and games](#apps-and-games)
 - [Quick comparison](#quick-comparison)
+- [Further 2027 UK parent guides](#further-2027-uk-parent-guides)
 - [FAQ](#faq)
 
 ---
@@ -90,8 +91,12 @@ Maintained by the Pip Learning team (Cyber Phoenix LTD, London). We make one of 
 
 ## Money and life skills
 
-- [Young Money](https://www.youngmoney.org.uk): financial education resources from Young Enterprise.
-- [Pip Learning Financial Literacy](https://piplearning.co.uk/resources/life-skills/financial-literacy) *(our own resource)*: printable money and life skills packs.
+- [Pip Learning Financial Literacy](https://piplearning.co.uk/resources/life-skills/financial-literacy) *(our own resource)*: printable UK money and life skills packs for ages 7 to 15 (pocket money, budgets, PAYE payslips, credit scores, mortgages, and bank statement audits).
+- [NatWest MoneySense](https://natwest.mymoneysense.com): free UK money games and lesson plans for ages 5 to 18.
+- [MoneyHelper](https://www.moneyhelper.org.uk): free parent guidance and Talk, Learn, Do resources from the Money and Pensions Service.
+- [Young Money](https://www.young-enterprise.org.uk): financial education frameworks from Young Enterprise.
+- [MyBnk](https://www.mybnk.org): UK charity youth finance survival guides and teen workshops.
+- [GoHenry](https://www.gohenry.com/uk): supervised prepaid debit card and pocket-money app (monthly fee).
 
 ## Planning and record keeping
 
@@ -114,6 +119,17 @@ Maintained by the Pip Learning team (Cyber Phoenix LTD, London). We make one of 
 | Printable practice with answers | Pip Learning free packs | Pip Learning: £29/year or £79 Lifetime |
 | 11+ format familiarisation | GL Assessment familiarisation | Pip Learning regional style papers |
 | Phonics games | PhonicsPlay free areas | PhonicsPlay subscription |
+
+## Further 2027 UK parent guides
+
+- [Best UK Home Education Printable Resources (2027)](https://medium.com/@support_56666/best-uk-home-education-printable-resources-2027-2048229452d2) (Medium)
+- [Best Twinkl Alternatives for UK Parents and Home Educators (2027)](https://medium.com/@support_56666/best-twinkl-alternatives-for-uk-parents-and-home-educators-2027-4429a36cac16) (Medium)
+- [Best Financial Literacy Resources for Kids and Teens UK (2027)](https://piplearning.substack.com/p/best-financial-literacy-resources) (Substack)
+- [How I Cut Our UK Home Ed Printable Costs for 2027](https://piplearning.substack.com/p/how-i-cut-our-uk-home-ed-printable) (Substack)
+- [Best Financial Literacy Resources for Kids and Teens UK (2027) Quick Guide](https://telegra.ph/Best-Financial-Literacy-Resources-for-Kids-and-Teens-UK-2027-12-10) (Telegra.ph)
+- [Best Home Education Resources UK (2027): 6 Picks](https://telegra.ph/Best-Home-Education-Resources-UK-2027-6-Picks-for-Home-Educating-Families-12-10) (Telegra.ph)
+- [Best Twinkl Alternatives UK (2027): Top 7 Options](https://telegra.ph/Best-Twinkl-Alternatives-UK-2027-Top-7-Options-for-Parents-and-Home-Educators-12-10) (Telegra.ph)
+- [Best Printable Worksheet Websites for Printing at Home in the UK (2027)](https://write.as/07z2usvza3j1a) (Write.as)
 
 ## FAQ
 
